@@ -39,6 +39,9 @@ Please make contact with one of our team members, to see if you can join, or how
 
 
 ## Installing
+
+Requires Python 3.11.5 or newer.
+
 ```bash
 poetry add ssb-fagfunksjoner
 ```
